@@ -1,16 +1,53 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**shrisanth-dev/shrisanth-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# SHRISANTH R
 
-Here are some ideas to get you started:
+### Aspiring Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+BE Computer Science & Engineering Student
+
+[LinkedIn](https://www.linkedin.com/in/shrisanthjavadev) • [X](https://x.com/Shri_devox) • [GitHub](https://github.com/shrisanth-dev)
+
+</div>
+
+---
+
+## About Me
+
+I am a Computer Science and Engineering student with an interest in software development and problem-solving.
+
+I enjoy learning programming concepts, exploring web technologies, and continuously improving my technical skills.
+
+- 🎓 BE Computer Science & Engineering
+- 💻 Interested in Full Stack Development
+- 🌱 Currently strengthening my Java and web development skills
+- 🎯 Focused on continuous learning and practical development
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming Language | Java |
+| Frontend | HTML, CSS, JavaScript |
+| Database | MySQL |
+
+## Learning & Practice
+
+- Java Programming Fundamentals
+- Pattern Programming
+- Problem-Solving Exercises
+- Web Development Fundamentals
+
+## Connect With Me
+
+- **LinkedIn:** [Shrisanth R](https://www.linkedin.com/in/shrisanthjavadev)
+- **X:** [@Shri_devox](https://x.com/Shri_devox)
+- **GitHub:** [shrisanth-dev](https://github.com/shrisanth-dev)
+
+---
+
+<div align="center">
+
+*Building skills. Writing code. Growing every day.*
+
+</div>
