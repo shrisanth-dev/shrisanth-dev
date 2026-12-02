@@ -1,104 +1,63 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=SHRISANTH%20R&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Full%20Stack%20Developer&descAlignY=58&descSize=20" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00D4FF&center=true&vCenter=true&width=650&lines=B.E.+Computer+Science+%26+Engineering+Student;Java+%C2%B7+HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+MySQL;Learning.+Building.+Growing." alt="Typing animation" />
-
-<br><br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrisanthjavadev)
-[![X](https://img.shields.io/badge/X-Follow-0D1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Shri_devox)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shrisanth-dev)
+<img src="assets/header.svg" alt="Shrisanth R, Aspiring Full Stack Developer" width="100%" />
 
 <br>
 
-![Open to Work](https://img.shields.io/badge/Open_to-Internships_%26_Entry--Level_Roles-00D4FF?style=for-the-badge&labelColor=0D1117&logo=target&logoColor=00D4FF)
+<a href="https://www.linkedin.com/in/shrisanthjavadev"><img src="https://img.shields.io/badge/LinkedIn-Connect-4c1d95?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/Shri_devox"><img src="https://img.shields.io/badge/X-@Shri__devox-4c1d95?style=flat&logo=x&logoColor=white" alt="X" /></a>
+<a href="mailto:shrisanth.tech@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-4c1d95?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/shrisanth-dev?tab=repositories"><img src="https://img.shields.io/badge/Open_to-Internships-7c3aed?style=flat" alt="Open to internships" /></a>
 
 </div>
 
 <br>
 
-## ⚡ About Me
+## About Me
 
-I'm a **B.E. Computer Science & Engineering** student from Salem, Tamil Nadu, who enjoys problem solving and writing clean code. I'm building a strong foundation in **Java**, **web development** and **databases**, and I'm working towards building real-world projects.
+I'm a **B.E. Computer Science & Engineering** student from Salem, Tamil Nadu. I enjoy solving problems and writing clean code, and I'm building a strong foundation in **Java**, **web development** and **databases**.
 
-> 🎯 **Goal:** Become a full stack developer and contribute to real-world products.
-
-<br>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,html,css,js,mysql&theme=dark" />
-<br><br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" />
-
-</div>
+I'm looking for an **internship or entry-level role** where I can learn from experienced engineers and grow into a full stack developer.
 
 <br>
 
-## 📂 Practice Repositories
+## Tech Stack
 
-Strong fundamentals come first. These repositories contain my hands-on Java practice.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ☕ Java_BasicTasks
-Java practice programs covering core fundamentals and basic problem-solving tasks.
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-Java_Fundamentals-00D4FF?style=flat-square&labelColor=0D1117)
-
-[View Repository →](https://github.com/shrisanth-dev/Java_BasicTasks)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔷 Java_PatternTask
-Java programs for pattern printing, building loop logic and problem-solving skills.
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-Loops_%26_Logic-00D4FF?style=flat-square&labelColor=0D1117)
-
-[View Repository →](https://github.com/shrisanth-dev/Java_PatternTask)
-
-</td>
-</tr>
-</table>
+<a href="https://www.java.com"><img src="https://img.shields.io/badge/Java-4c1d95?style=flat&logo=openjdk&logoColor=white" alt="Java" /></a>
+<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-4c1d95?style=flat&logo=html5&logoColor=white" alt="HTML5" /></a>
+<a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-4c1d95?style=flat&logo=css3&logoColor=white" alt="CSS3" /></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-4c1d95?style=flat&logo=javascript&logoColor=white" alt="JavaScript" /></a>
+<a href="https://www.mysql.com"><img src="https://img.shields.io/badge/MySQL-4c1d95?style=flat&logo=mysql&logoColor=white" alt="MySQL" /></a>
+<a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-4c1d95?style=flat&logo=git&logoColor=white" alt="Git" /></a>
+<a href="https://github.com/shrisanth-dev"><img src="https://img.shields.io/badge/GitHub-4c1d95?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.jetbrains.com/idea/"><img src="https://img.shields.io/badge/IntelliJ_IDEA-4c1d95?style=flat&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" /></a>
+<a href="https://code.visualstudio.com"><img src="https://img.shields.io/badge/VS_Code-4c1d95?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code" /></a>
 
 <br>
 
-## 🚧 Upcoming Projects
+## Repositories
 
-| Project | Tech | Status |
+| Repository | What's inside | Language |
 |---|---|---|
-| Student Management System | Java, MySQL | 🕐 Planned |
-| Personal Portfolio Website | HTML, CSS, JavaScript | 🕐 Planned |
+| [**Java_BasicTasks**](https://github.com/shrisanth-dev/Java_BasicTasks) | Core Java practice programs and basic problem-solving tasks | `Java` |
+| [**Java_PatternTask**](https://github.com/shrisanth-dev/Java_PatternTask) | Pattern printing programs to build loop logic | `Java` |
 
 <br>
 
-## 📈 Currently Learning
+## Roadmap
 
-- ☕ Core Java & Object-Oriented Programming
-- 🧠 Data Structures & Problem Solving
-- 🌐 Responsive Web Design
-- 🗄️ SQL & Database Design
-- ⚙️ Backend Development with Java *(up next)*
+- [x] Java fundamentals
+- [x] Pattern programming and logic building
+- [ ] Object-Oriented Programming *(in progress)*
+- [ ] Data Structures and Algorithms
+- [ ] Student Management System (Java + MySQL)
+- [ ] Personal Portfolio Website (HTML, CSS, JavaScript)
+- [ ] Backend development with Java
 
 <br>
-
-## 📫 Let's Connect
 
 <div align="center">
 
-I'm open to **internships and entry-level opportunities**. Feel free to reach out!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shrisanth_R-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrisanthjavadev)
-[![X](https://img.shields.io/badge/X-@Shri__devox-0D1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Shri_devox)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" />
+<sub>Open to opportunities · Always learning · Building with purpose</sub>
 
 </div>
